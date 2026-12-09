@@ -27,6 +27,7 @@
 ## 🧠 알고리즘
 
 ```mermaid
+%%{init: {"flowchart": {"htmlLabels": false}} }%%
 flowchart TD
     A[입력 파싱 · 중복 · 범위 검사] --> B{원소 개수}
     B -- 5개 이하 --> C[경우별 최소 명령 정렬<br/>sort_two ~ sort_five]
