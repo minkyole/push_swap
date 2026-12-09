@@ -29,13 +29,13 @@
 ```mermaid
 %%{init: {"flowchart": {"htmlLabels": false}} }%%
 flowchart TD
-    A[입력 파싱 · 중복 · 범위 검사] --> B{원소 개수}
-    B -- 5개 이하 --> C[경우별 최소 명령 정렬<br/>sort_two ~ sort_five]
-    B -- 6개 이상 --> D[피벗 2개로 3구간 분할]
-    D --> E[구간을 A와 B로 나눠 보내기]
-    E --> F[각 구간을 재귀적으로 퀵 정렬]
-    F --> G[작은 구간은 직접 정렬]
-    C --> H[명령 리스트 최적화<br/>sa+sb→ss, ra+rb→rr, rra+rrb→rrr]
+    A[입력 파싱 ·<br/>중복 · 범위<br/>검사] --> B{원소 개수}
+    B -- 5개 이하 --> C[경우별 최소<br/>명령 정렬<br/>sort_two ~<br/>sort_five]
+    B -- 6개 이상 --> D[피벗 2개로<br/>3구간 분할]
+    D --> E[구간을 A와 B로<br/>나눠 보내기]
+    E --> F[각 구간을<br/>재귀적으로 퀵<br/>정렬]
+    F --> G[작은 구간은<br/>직접 정렬]
+    C --> H[명령 리스트<br/>최적화<br/>sa+sb→ss,<br/>ra+rb→rr,<br/>rra+rrb→rrr]
     G --> H
     H --> I[명령 출력]
 ```
