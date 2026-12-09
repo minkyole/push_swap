@@ -17,12 +17,12 @@
 스택 A에 들어온 정수를 스택 B와 아래 명령만 써서 오름차순으로 정렬합니다.
 목표는 **명령 수를 최소로** 만드는 것입니다.
 
-| 종류 | 명령 | 동작 |
+| 종⁠류 | 명⁠령 | 동⁠작 |
 |---|---|---|
-| 🔄 Swap | `sa` `sb` `ss` | 맨 위 두 원소 교환 |
-| ➡️ Push | `pa` `pb` | 다른 스택 맨 위로 옮기기 |
-| ⬆️ Rotate | `ra` `rb` `rr` | 맨 위 원소를 맨 아래로 |
-| ⬇️ Reverse | `rra` `rrb` `rrr` | 맨 아래 원소를 맨 위로 |
+| 🔄 Swap | `sa` `sb` `ss` | 맨 위 두 원⁠소 교⁠환 |
+| ➡️ Push | `pa` `pb` | 다⁠른 스⁠택 맨 위⁠로 옮⁠기⁠기 |
+| ⬆️ Rotate | `ra` `rb` `rr` | 맨 위 원⁠소⁠를 맨 아⁠래⁠로 |
+| ⬇️ Reverse | `rra` `rrb` `rrr` | 맨 아⁠래 원⁠소⁠를 맨 위⁠로 |
 
 ## 🧠 알고리즘
 
@@ -65,14 +65,14 @@ ARG="3 2 5 1 4"; ./push_swap $ARG | ./checker $ARG    # OK / KO
 <details>
 <summary><b>파일별 역할 보기</b></summary>
 
-| 파일 | 역할 |
+| 파⁠일 | 역⁠할 |
 |---|---|
-| `main.c`, `push_swap_util.c` | 입력 파싱과 검사 |
-| `list*.c` | 스택용 이중 연결 리스트 |
-| `command*.c` | 스택 명령 구현 |
-| `sort_two.c` ~ `sort_five*.c` | 원소 5개 이하 정렬 |
-| `quick_sort*.c` | 피벗 2개 퀵 정렬 (분할 · 복원 · 크기별 처리) |
-| `list_command*.c` | 명령 리스트 최적화 |
+| `main.c`, `push_swap_util.c` | 입⁠력 파⁠싱⁠과 검⁠사 |
+| `list*.c` | 스⁠택⁠용 이⁠중 연⁠결 리⁠스⁠트 |
+| `command*.c` | 스⁠택 명⁠령 구⁠현 |
+| `sort_two.c` ~ `sort_five*.c` | 원⁠소 5개 이⁠하 정⁠렬 |
+| `quick_sort*.c` | 피⁠벗 2개 퀵 정⁠렬 (분⁠할 · 복⁠원 · 크⁠기⁠별 처⁠리) |
+| `list_command*.c` | 명⁠령 리⁠스⁠트 최⁠적⁠화 |
 | `checker*_bonus.c` | Bonus: checker |
 
 </details>
